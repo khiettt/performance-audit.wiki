@@ -61,10 +61,6 @@ Er zijn twee lange taken gevonden die veel tijd kosten om te laden. 100 ms en 71
 
 ### Desktop
 
-
-
-<img width="554" height="562" alt="Scherm­afbeelding 2026-04-16 om 18 18 12" src="https://github.com/user-attachments/assets/17439218-e163-4919-b232-0ced04f0322c" />
-
 ## De verschillen tussen mobile en desktop
 
 **Wat is het zelfde gebleven?**
@@ -72,6 +68,8 @@ Er zijn twee lange taken gevonden die veel tijd kosten om te laden. 100 ms en 71
 * Er is **_ongebruikte CSS_** gevonden
 * Ongebruikte JavaScript
 * Grote netwerkpayloads
+
+<img width="554" height="562" alt="Scherm­afbeelding 2026-04-16 om 18 18 12" src="https://github.com/user-attachments/assets/17439218-e163-4919-b232-0ced04f0322c" />
 
 <hr>
 
