@@ -1,0 +1,85 @@
+# Performance Audit - Klein&Co 
+
+## Lighthouse Performance test:
+
+Ik heb een lighthouse performance test uitgevoerd op de website van Klein&Co. 
+
+<hr>
+
+### Mobile
+
+Dit zijn de test resultaten. Zoals je ziet is de resultaat best laag. Bij [diagnostics](#diagnostics) Zie je hoe ik alles ga ontleden en uitzoeken wat er fout is. 
+
+<img width="500" height="563" alt="Scherm­afbeelding 2026-04-16 om 14 39 44" src="https://github.com/user-attachments/assets/d0eff0f5-3e0b-4dc9-8079-cf9ba6c93d65" />
+
+<hr>
+
+#### Diagnostics
+
+1. De _**back/forward cache feature**_ wordt geblokeert
+
+ Klein&Co gebruikt een video van Vimeo (een externe player), Vimeo heeft zijn eigen JavaScript en gebruikt waarschijnlijk een `unload` event dat blokkeert de _**back/forward cache feature**_
+
+2. Er is **_ongebruikte CSS_** gevonden
+
+Ongebruikte CSS kan de pagina vertragen. Er kan 12.1 KiB bespaart worden als de onnodige CSS verwijderd wordt. 
+
+3. Ongebruikte JavaScript
+
+Het berekenen van de scripts wordt door twee gedeeld. Als je de script van Google reCAPTCHA verwijderd bespaar je 157.4 KiB en de overige script is 25.9 KiB. Dus je kan wel tot 183 KiB besparen als de onnodige Javascript verwijderd wordt.
+
+4. Grote netwerkpayloads
+
+Door enorme netwerkpayloads kan het de gebruiker ook echt geld kosten. Het is mogelijk dat het laden van de pagina's veel meer tijd kost en als de gebruiker zijn/haar mobiele data gebruikt kost dat ook meer data. Het verminder van de netwerkpayloads is dus goed voor de ervaring van de gebruiker. 
+
+5. long main-thread tasks
+
+Er zijn twee lange taken gevonden die veel tijd kosten om te laden. 100 ms en 71 ms worden als lang gezien. Dat kan er voor zorgen dat de pagina wat minder snel reageert. 
+
+
+<img width="654" height="223" alt="Scherm­afbeelding 2026-04-16 om 14 47 23" src="https://github.com/user-attachments/assets/d4bd861b-1e01-4dcf-945d-7d68b851610f" />
+
+<hr>
+
+#### Passed audits
+
+* De pagina laadt snel
+* De website is niet te druk opgebouwd
+* Er wordt geen dubbele code geladen
+* De pagina blijft stabiel (springt niet raar heen en weer)
+* De website reageert goed als je klikt
+* De verbinding met de server is snel en modern
+* De site werkt goed op mobiel
+* De code is netjes “opgeschoond” en kleiner gemaakt
+* Er wordt gemeten hoe snel de site is
+* De code van de site werkt snel
+* De browser heeft het niet te druk
+* Animaties zijn soepel en niet zwaar
+* Afbeeldingen verspringen niet tijdens het laden
+
+<hr>
+
+### Desktop
+
+
+
+<img width="554" height="562" alt="Scherm­afbeelding 2026-04-16 om 18 18 12" src="https://github.com/user-attachments/assets/17439218-e163-4919-b232-0ced04f0322c" />
+
+## De verschillen tussen mobile en desktop
+
+** Wat is het zelfde gebleven? **
+
+* Er is **_ongebruikte CSS_** gevonden
+* Ongebruikte JavaScript
+* Grote netwerkpayloads
+
+<hr>
+
+
+
+
+
+
+
+
+
