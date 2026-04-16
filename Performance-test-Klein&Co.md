@@ -67,7 +67,7 @@ Er zijn twee lange taken gevonden die veel tijd kosten om te laden. 100 ms en 71
 
 ## De verschillen tussen mobile en desktop
 
-** Wat is het zelfde gebleven? **
+**Wat is het zelfde gebleven?**
 
 * Er is **_ongebruikte CSS_** gevonden
 * Ongebruikte JavaScript
