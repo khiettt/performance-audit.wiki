@@ -73,6 +73,42 @@ Er zijn twee lange taken gevonden die veel tijd kosten om te laden. 100 ms en 71
 
 <hr>
 
+# PageSpeed Insights
+
+De website van Klein&Co heb ik ook door de [PageSpeed Insights](https://pagespeed.web.dev/) test door gevoerd. Zoals je ziet zijn de resultaten veel lager dan bij de lighthouse test. Hieronder vertel ik meer over de verschillen. 
+
+<img width="658" height="731" alt="Scherm­afbeelding 2026-04-19 om 19 17 25" src="https://github.com/user-attachments/assets/bc6837c1-51a1-44ee-bc52-3fcdb1742e1f" />
+
+### Analyse
+ 
+Hoewel de uitslag veel lager is dan bij de lighthouse test zijn de diagnostics het zelfde. Opnieuw komen dezen foutmeldingen voor:
+* Ongebruikte Javascript 
+* Ongebruikt CSS
+* Grote netwerkpayloads
+* Lange taken in thread
+
+<hr>
+
+## Desktop versie
+
+Het zelfde geldt voor de desktop versie hoewel de resultaten laag zijn, komen de zelfde foutmeldingen voor.
+
+<img width="658" height="699" alt="Scherm­afbeelding 2026-04-19 om 19 27 38" src="https://github.com/user-attachments/assets/c354afdb-1c82-4243-bfd6-6135bc806d19" />
+
+### diagnostics:
+
+* Ongebruikte CSS
+* Ongebruikte JavaScript
+* Grote netwerkpayloads
+
+
+### De verschillen tussen Lighthouse en PageSpeed Insights
+
+
+....................
+
+
+
 
 
 
