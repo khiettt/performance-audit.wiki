@@ -117,6 +117,11 @@ Hoewel PageSpeed Insight en Lighthouse de zelfde engine gebruiken, biedt Pagespe
 
 De performance geven een lagere uitkomst, dat komt door: 
 * De uitkomst verschillen in de metrics 
+* PadeSpeed Insight gebruikt echte gebruikers data 
+* PadeSpeed Insight test op google server en niet local net als Lighthouse 
+
+<hr>
+
 
 
 
