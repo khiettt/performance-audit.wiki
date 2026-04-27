@@ -81,7 +81,7 @@ De website van Klein&Co heb ik ook door de [PageSpeed Insights](https://pagespee
 
 ### Analyse
  
-Hoewel de uitslag veel lager is dan bij de lighthouse test zijn de diagnostics het zelfde. Opnieuw komen dezen foutmeldingen voor:
+Hoewel de uitslag veel lager is dan bij de lighthouse test zijn de diagnostics het zelfde. Opnieuw komen de zelfde foutmeldingen voor:
 * Ongebruikte Javascript 
 * Ongebruikt CSS
 * Grote netwerkpayloads
@@ -91,7 +91,7 @@ Hoewel de uitslag veel lager is dan bij de lighthouse test zijn de diagnostics h
 
 ## Desktop versie
 
-Het zelfde geldt voor de desktop versie hoewel de resultaten laag zijn, komen de zelfde foutmeldingen voor.
+Als ik kijk naar de desktop versie, komen de zelfde foutmeldingen voor.
 
 <img width="658" height="699" alt="Scherm­afbeelding 2026-04-19 om 19 27 38" src="https://github.com/user-attachments/assets/c354afdb-1c82-4243-bfd6-6135bc806d19" />
 
@@ -100,12 +100,25 @@ Het zelfde geldt voor de desktop versie hoewel de resultaten laag zijn, komen de
 * Ongebruikte CSS
 * Ongebruikte JavaScript
 * Grote netwerkpayloads
+* long main-thread tasks
 
 
 ### De verschillen tussen Lighthouse en PageSpeed Insights
 
+Hoewel PageSpeed Insight en Lighthouse de zelfde engine gebruiken, biedt Pagespeed Insight een realistischer beeld van hoe gebruikers een site daadwerkelijk ervaren. Dat komt omdat PageSpeed Insight echte gebruikers data gebruikt oftewel Chrome User Experience Report (CrUX) 
 
-....................
+
+**Wat is het zelfde gebleven?**
+* De foutmeldingen zijn het zelfde gebleven. 
+* mobile blijft trager dan desktop 
+
+
+**Wat zijn de verschillen?**
+
+De performance geven een lagere uitkomst, dat komt door: 
+* De uitkomst verschillen in de metrics 
+
+
 
 
 
