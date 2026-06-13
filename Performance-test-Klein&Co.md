@@ -122,6 +122,25 @@ De performance geven een lagere uitkomst, dat komt door:
 
 <hr>
 
+## WebPageTest
+
+De waterfall test ziet er redelijk goed uit. Vooral de LCP (1,69 seconden) en de CLS (0,001) scoren erg goed. Dit betekent dat de belangrijkste content snel zichtbaar wordt en dat de pagina tijdens het laden vrijwel niet verspringt.
+
+Bij het bekijken van de waterfall viel op dat er veel **render-blocking requests** aanwezig zijn. Deze bestaan het meest uit CSS-bestanden. Render-blocking bestanden moeten eerst geladen worden voordat de browser de pagina volledig kan laten zien.
+
+Verder maakt de website gebruik van externe bronnen zoals Google Fonts, Font Awesome en Google reCAPTCHA. Deze zorgen voor extra verzoeken naar externe servers, dit kan invloed hebben op de laadtijd.
+
+<img width="614" height="610" alt="Scherm­afbeelding 2026-06-13 om 11 38 14" src="https://github.com/user-attachments/assets/9194e4fe-4d8d-4725-82dc-d0c2e363be4a" />
+
+<img width="614" height="610" alt="Scherm­afbeelding 2026-06-13 om 12 35 51" src="https://github.com/user-attachments/assets/455cda4f-7eba-45a3-8043-3c10b2f30f9d" />
+
+
+### Verbeterpunten 
+
+Een mogelijk verbeterpunt is het verminderen van het aantal CSS-bestanden. Hierdoor zijn er minder render-blocking requests nodig voordat de pagina kan worden weergegeven. Daarnaast kan worden onderzocht of het mogelijk is om fonts lokaal te hosten in plaats van via Google Fonts. Dit kan het aantal externe verzoeken verminderen en mogelijk zorgen voor een snellere laadtijd.
+
+
+
 
 
 
